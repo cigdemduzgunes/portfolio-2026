@@ -505,7 +505,7 @@ body.nav-away .nav{transform:translateY(-110%)}
 .my-body{display:grid;grid-template-columns:repeat(12,1fr);column-gap:20px;padding:clamp(50px,9vh,110px) var(--pad) 0;align-items:start}
 .my-text{grid-column:1/5;color:var(--on-dark-2)}
 .my-text > p:first-child{margin:0;color:var(--on-dark)}
-.my-plan{margin-top:48px!important;width:min(100%,380px)}
+.my-plan{margin-top:48px!important;width:min(100%,440px)}
 .my-figs{grid-column:6/13;display:grid;gap:clamp(30px,6vh,70px)}
 .my-in{width:72%;justify-self:end}
 
@@ -564,3 +564,4 @@ body.nav-away .nav{transform:translateY(-110%)}
 @media (max-width:480px){.nav-links{gap:12px}.nav a{font-size:12px}}
 .p-my .mypart,.p-ks .mypart,.p-kn .mypart{color:var(--on-dark)}
 @media (max-width:480px){.nav-name{display:none}.nav{justify-content:flex-end}}
+.kp-stage,.seq-stage,.seq-plan{background:#f2eee9}
