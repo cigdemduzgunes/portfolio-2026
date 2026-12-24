@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Çiğdem Düzgüneş — Architect &amp; Creative Technologist</title>
+<meta name="description" content="Architecture, real-time 3D and interactive environments by Çiğdem Düzgüneş.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#11100f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2311100f'/%3E%3Ctext x='16' y='22' font-family='Georgia' font-size='17' fill='%23ece8e1' text-anchor='middle'%3EÇD%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="./assets/fonts/InterTight-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./assets/fonts/InterTight-normal-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./assets/site.css">
+</head>
+<body class="is-loading">
+
+<header class="nav" aria-label="Site">
+  <a class="nav-name" href="#top">Çiğdem Düzgüneş</a>
+  <nav class="nav-links">
+    <a class="nav-wide" href="#sequence">Process</a>
+    <a href="#interactive">Interactive</a>
+    <a href="#built">Built</a>
+    <a href="#archviz">ArchViz</a>
+    <a href="#twins">Cities</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<section class="hero" id="hero" aria-label="Introduction">
+  <div class="hero-stage">
+    <video class="hero-video" muted playsinline loop autoplay preload="auto" poster="./media/img/hero-poster.webp"
+      data-src-d="./media/v/hero.mp4" data-src-m="./media/v/hero-m.mp4"></video>
+    <div class="hero-shade"></div>
+    <svg class="hero-mask" aria-hidden="true" preserveAspectRatio="none">
+      <defs>
+        <mask id="heroMask" maskUnits="userSpaceOnUse">
+          <rect class="hm-bg" x="0" y="0" width="100%" height="100%" fill="#fff"/>
+          <g class="hm-rot"><g class="hm-type">
+            <text class="hm-l1" fill="#000">Çiğdem</text>
+            <text class="hm-l2" fill="#000">Düzgüneş</text>
+          </g></g>
+        </mask>
+      </defs>
+      <rect class="hm-paper" x="0" y="0" width="100%" height="100%" fill="#f1eee8" mask="url(#heroMask)"/>
+    </svg>
+    <h1 class="sr-only">Çiğdem Düzgüneş, Architect and Creative Technologist</h1>
+
+    <div class="hero-meta hero-meta--top">
+      <span>Architect &amp; Creative Technologist</span>
+      <span class="hm-right">Portfolio 2026</span>
+    </div>
+    <div class="hero-meta hero-meta--bottom">
+      <ul class="hero-fields">
+        <li>Architecture</li><li>Real-Time 3D</li><li>Interactive Environments</li><li>Design Technology</li>
+      </ul>
+      <span class="hero-scroll">Scroll to enter <i></i></span>
+    </div>
+
+    <div class="hero-after">
+      <p class="hero-statement"><span>Architecture,</span> <em>made walkable</em> <span>before it is built.</span></p>
+      <p class="hero-caption">2+1 apartment, dining and library wall · real-time render from the Residential Sales Application</p>
+    </div>
+  </div>
+</section>
+
+<section class="seq-intro" aria-labelledby="seq-title">
+  <p class="eyebrow">02 — Process</p>
+  <h2 id="seq-title" class="display split"><span>From Representation</span> <span><em>to</em> Experience</span></h2>
+  <p class="lede">One living room of a 3+1 apartment, followed from the plan to a space the camera can move through. Every frame below comes from the same scene.</p>
+</section>
+
+<section class="seq" id="sequence" aria-label="From plan to interactive space">
+  <div class="seq-stage">
+    <div class="seq-layer seq-plan"><img src="./media/img/plan31.webp" alt="Furnished plan of the 3+1 apartment, rendered from above" width="2880" height="1620" decoding="async"></div>
+    <div class="seq-layer seq-top"><img src="./media/img/s31-top.webp" alt="Top camera over the living room: zebra rug, low table and sofa" width="1920" height="1080" loading="lazy" decoding="async"></div>
+    <div class="seq-layer seq-eye"><img src="./media/img/s31-eye.webp" alt="Eye-level render of the living room with library wall" width="1920" height="1080" loading="lazy" decoding="async"></div>
+    <canvas class="seq-layer seq-walk" aria-label="Real-time camera moving through the living room"></canvas>
+    <div class="seq-scrim" aria-hidden="true"></div>
+
+    <div class="seq-ui">
+      <div class="seq-count"><span class="seq-n">01</span><span class="seq-of">/ 04</span></div>
+      <div class="seq-words" aria-live="polite">
+        <h3 class="seq-word is-on" data-i="0">Plan</h3>
+        <h3 class="seq-word" data-i="1">Model</h3>
+        <h3 class="seq-word" data-i="2">Render</h3>
+        <h3 class="seq-word" data-i="3">Experience</h3>
+      </div>
+      <div class="seq-notes">
+        <p class="seq-note is-on" data-i="0">The furnished 3+1 plan. The living room sits in the curved corner, between the dining table and the bedrooms.</p>
+        <p class="seq-note" data-i="1">The same scene from a camera above the sofa: materials, rug pattern and furniture at real scale.</p>
+        <p class="seq-note" data-i="2">An eye-level still from that scene, composed like an interior photograph.</p>
+        <p class="seq-note" data-i="3">The camera starts moving. Scroll drives a real-time pass through the room.</p>
+      </div>
+      <ol class="seq-rail" aria-hidden="true">
+        <li class="is-on"><b></b>Plan</li><li><b></b>Model</li><li><b></b>Render</li><li><b></b>Experience</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="ia-open" id="interactive" aria-labelledby="ia-title">
+  <p class="eyebrow">03 — Interactive Architecture &amp; Real Estate</p>
+  <h2 id="ia-title" class="mega split"><span>Spaces you</span> <span>can <em>operate</em></span></h2>
+  <p class="credit">On these projects I ran the process: art direction, the choice of medium and the conversation with the technical team. Modelling and development were mostly the work of the teams. The visual quality and the post-production were mine.</p>
+  <ol class="ia-index">
+    <li><a href="#p-sales">Residential Sales Application</a></li>
+    <li><a href="#p-living3d">Living3D</a></li>
+    <li><a href="#p-grid">Grid Builder</a></li>
+    <li><a href="#p-dexcook">DexCook</a></li>
+    <li><a href="#p-modular-kitchen">Modular Kitchen</a></li>
+    <li><a href="#p-vr">Archive: Ege Yapı 360° · VR Catalogue · Diori Hamani Airport VR</a></li>
+  </ol>
+</section>
+
+<article class="p-sales" id="p-sales" aria-labelledby="sales-title">
+  <div class="sales-cover">
+    <img class="sales-bld" src="./media/img/building.webp" alt="The residential building in its modelled city block" width="1920" height="1080" loading="lazy" decoding="async">
+    <div class="sales-head">
+      <span class="pnum">3.1</span>
+      <h3 id="sales-title" class="ptitle">Residential<br>Sales Application</h3>
+      <p class="psub">Unit search, plans and furnished rooms in one real-time model · Atlas Space</p>
+    </div>
+  </div>
+
+
+    <div class="b3d" data-b3d data-model="off" aria-label="The building, floors and units">
+    <div class="b3d-pin">
+      <div class="b3d-stage"><img class="b3d-poster" src="./media/seq/approach/a120.webp" width="1600" height="900" alt="The residential building from the street at late afternoon" loading="lazy" decoding="async"><canvas class="b3d-seq" data-seq="./media/seq/approach/a" data-n="121" data-seq-phone="./media/seq/approach/p/a" data-n-phone="61" data-box-phone="440 0 720 900" aria-hidden="true"></canvas></div>
+      <div class="b3d-hud">
+        <p class="b3d-kicker"><span>3.1 · Building</span> Rendered in Unreal Engine</p>
+        <ol class="b3d-steps">
+          <li class="is-on"><span>01</span><h4>The block</h4><p>The building inside its modelled city block, lit by a late-afternoon sun.</p></li>
+          <li><span>02</span><h4>The building</h4><p>The camera comes down to street level, where a buyer would first see it.</p></li>
+          <li><span>03</span><h4>The floors</h4><p>Each floor lights up as its own band.</p></li>
+          <li><span>04</span><h4>The units</h4><p>Four unit types, each opened as its plan. Plans are from the original application.</p></li>
+        </ol>
+        <p class="b3d-floor" aria-live="polite"></p>
+        <p class="b3d-status"></p>
+      </div>
+      <div class="b3d-views" role="group" aria-label="Camera view"><button type="button" data-view="block" aria-pressed="false">Block</button><button type="button" data-view="aerial" aria-pressed="false">Aerial</button><button type="button" data-view="street" aria-pressed="true">Street</button></div>
+      <div class="b3d-plate">
+        <div class="b3d-plate-h"><span>04</span><h4>The units</h4><p>Plans of four unit types, from the original application.</p></div>
+        <div class="b3d-tabs" role="group" aria-label="Unit type"><button type="button" data-u="0" aria-pressed="true">1+0</button><button type="button" data-u="1" aria-pressed="false">1+1</button><button type="button" data-u="2" aria-pressed="false">2+1</button><button type="button" data-u="3" aria-pressed="false">3+1</button></div>
+        <div class="b3d-figs"><figure class="b3d-u is-on" data-u="0"><img src="./media/img/re-plan-1p0.webp" width="1920" height="1080" alt="1+0 unit plan from the original application" loading="lazy" decoding="async"><figcaption>1+0 unit · plan</figcaption></figure><figure class="b3d-u" data-u="1"><img src="./media/img/re-plan-1p1.webp" width="1920" height="1080" alt="1+1 unit plan from the original application" loading="lazy" decoding="async"><img class="b3d-room" src="./media/img/re-1p1-living.webp" width="1920" height="1080" alt="1+1 unit, living room render" loading="lazy" decoding="async"><figcaption>1+1 unit · plan and living room</figcaption></figure><figure class="b3d-u" data-u="2"><img src="./media/img/re-plan-2p1.webp" width="1920" height="1080" alt="2+1 unit plan from the original application" loading="lazy" decoding="async"><img class="b3d-room" src="./media/img/re-2p1-living.webp" width="1920" height="1080" alt="2+1 unit, living room render" loading="lazy" decoding="async"><figcaption>2+1 unit · plan and living room</figcaption></figure><figure class="b3d-u" data-u="3"><img src="./media/img/re-plan-3p1.webp" width="1920" height="1080" alt="3+1 unit plan from the original application" loading="lazy" decoding="async"><img class="b3d-room" src="./media/img/re-3p1-living.webp" width="1920" height="1080" alt="3+1 unit, living room render" loading="lazy" decoding="async"><figcaption>3+1 unit · plan and living room</figcaption></figure></div>
+      </div>
+      <p class="b3d-hint"><span class="h-fine">Point at a floor</span><span class="h-touch">Tap a floor</span></p>
+    </div>
+  </div>
+
+  <div class="sales-tour">
+    <div class="sales-steps">
+      <div class="sales-step is-on" data-i="0"><span>01</span><h4>Find the unit</h4><p>Filter by surface, budget, bedroom count and availability. Matching floors light up on the façade.</p></div>
+      <div class="sales-step" data-i="1"><span>02</span><h4>Open the plan</h4><p>The selected unit opens as a plan inside the application, over the building.</p></div>
+      <div class="sales-step" data-i="2"><span>03</span><h4>Step into the room</h4><p>From the plan, each room opens as a furnished interior from the same model.</p></div>
+    </div>
+    <div class="sales-screen">
+      <figure class="ss-frame is-on" data-i="0"><img src="./media/img/re-f-unit.webp" width="1920" height="1080" alt="Unit search screen with highlighted floors" loading="lazy" decoding="async"></figure>
+      <figure class="ss-frame" data-i="1"><img src="./media/img/re-f-plan.webp" width="1920" height="1080" alt="Unit plan opened in the application" loading="lazy" decoding="async"></figure>
+      <figure class="ss-frame" data-i="2"><img src="./media/img/re-f-room.webp" width="1920" height="1080" alt="Bedroom view opened from the plan" loading="lazy" decoding="async"></figure>
+      <button class="play-btn" type="button" data-video="./media/v/realestate.mp4" aria-label="Play the application screen recording"><i></i><span>Play screen recording</span></button>
+      <p class="ss-cap">Unedited captures of the application</p>
+    </div>
+  </div>
+
+  <p class="mypart mypart--dark"><b>My part</b><span>Process and medium. A buyer needs the drawing, the building and the room together, so the project became one real-time application instead of a set of separate renders. I directed how the building and the interiors look, kept design and development working from the same picture, and finished the images.</span></p>
+
+  <details class="info">
+    <summary><span>Project notes</span><i></i></summary>
+    <div class="info-body">
+      <p>Off-plan buyers choose a flat from a building that does not exist yet. The application keeps the building, its plans and its rooms in one model so the drawing and the space are read together.</p>
+      <dl>
+        <dt>Studio</dt><dd>Atlas Space</dd>
+        <dt>Role</dt><dd>Process, art direction, choice of medium, visual quality and post-production</dd>
+        <dt>Tools</dt><dd>Unreal Engine · 3ds Max · V-Ray</dd>
+        <dt>Includes</dt><dd>Unit search · amenities layer · plan-to-room navigation for five unit types (1+0 to 4+1)</dd>
+      </dl>
+      <a class="ext" href="https://youtu.be/K3iSEOE4scQ" target="_blank" rel="noopener">Walkthrough on YouTube</a>
+    </div>
+  </details>
+</article>
+
+<article class="p-l3d" id="p-living3d" aria-labelledby="l3d-title">
+  <div class="l3d-media">
+    <video class="autoplay" muted playsinline loop preload="none" poster="./media/img/living3d-poster.webp" data-src="./media/v/living3d.mp4"></video>
+  </div>
+  <div class="l3d-text">
+    <span class="pnum">3.2</span>
+    <h3 id="l3d-title" class="ptitle">Living3D</h3>
+    <p class="pquote">Interactive interior presentation: furnished rooms, then a configurator to restyle them.</p>
+    <p class="psub">Atlas Space · render and configurator segments of the project film</p>
+    <p class="mypart mypart--in"><b>My part</b><span>Art direction. The dark shell, the arches and the leather and timber tones hold one mood, so a room stays recognisable while its furniture changes. I set that look with the team and did the post-production.</span></p>
+    <details class="info info--light info--inline">
+      <summary><span>Project notes</span><i></i></summary>
+      <div class="info-body">
+        <p class="small">Stock-footage shots in the original film are left out here.</p>
+        <a class="ext" href="https://youtu.be/tvlKGZxp6h4" target="_blank" rel="noopener">Project film on YouTube</a>
+      </div>
+    </details>
+  </div>
+</article>
+
+<article class="p-grid" id="p-grid" aria-labelledby="grid-title">
+  <div class="grid-stage">
+    <div class="grid-head">
+      <span class="pnum">3.3</span>
+      <h3 id="grid-title" class="ptitle">Grid Builder</h3>
+      <p class="psub">A room configurator: enter the dimensions, furnish on a snapping grid, check it in VR · Atlas Space</p>
+    </div>
+    <div class="grid-screen">
+      <canvas class="grid-canvas" aria-label="Screen recording of a room being configured, driven by scroll"></canvas>
+      <div class="grid-time"><span class="gt-bar"><i></i></span><span class="gt-label">Screen recording, scroll to play</span></div>
+    </div>
+    <ol class="grid-steps">
+      <li data-at="0"><b>01</b>Room from dimensions</li>
+      <li data-at="0.05"><b>02</b>Furniture on the grid</li>
+      <li data-at="0.18"><b>03</b>Lighting</li>
+      <li data-at="0.54"><b>04</b>Openings</li>
+      <li data-at="0.63"><b>05</b>Floor material</li>
+      <li data-at="0.87"><b>06</b>Wall colour</li>
+    </ol>
+  </div>
+  <p class="mypart"><b>My part</b><span>Choice of medium and the work with developers. A layout is easier to judge at full scale, so the grid leads into VR. I led the process between design and development and directed how each step appears on screen.</span></p>
+  <details class="info info--light">
+    <summary><span>Project notes</span><i></i></summary>
+    <div class="info-body">
+      <p>Interior layouts are usually agreed through drawings and finished renders. Here the client and designer change the room together, and every change is lit in real time.</p>
+      <dl>
+        <dt>Studio</dt><dd>Atlas Space</dd>
+        <dt>Role</dt><dd>Process, art direction, choice of medium, coordination with the developers</dd>
+        <dt>Tools</dt><dd>Unreal Engine · VR</dd>
+      </dl>
+      <a class="ext" href="https://youtu.be/RhaFrj-11a4" target="_blank" rel="noopener">Full screen recording on YouTube</a>
+    </div>
+  </details>
+</article>
+
+
+<article class="p-dex" id="p-dexcook" aria-labelledby="dex-title">
+  <div class="dex-cover">
+    <img class="dex-bg" src="./media/img/dex-1.webp" width="1920" height="1080" alt="Living area of the DexCook pavilion: stone wall, island kitchen and full-height glazing" loading="lazy" decoding="async">
+    <div class="dex-head">
+      <span class="pnum">3.4</span>
+      <h3 id="dex-title" class="ptitle">DexCook</h3>
+      <p class="psub">A kitchen pavilion built in Unreal Engine · real-time captures</p>
+    </div>
+  </div>
+  <div class="dex-grid">
+    <figure class="dex-a"><img src="./media/img/dex-2.webp" width="1920" height="1080" alt="Kitchen island under the timber screen ceiling" loading="lazy" decoding="async"></figure>
+    <figure class="dex-b"><img src="./media/img/dex-3.webp" width="1920" height="1080" alt="Dining table set toward the glazing" loading="lazy" decoding="async"></figure>
+    <p class="dex-text">A double-height pavilion: a rough stone wall, a long island and a dining table set against full-height glazing. The space was built to be walked through in real time, not as a fixed render.</p>
+    <figure class="dex-c"><img src="./media/img/dex-4.webp" width="1920" height="1080" alt="The island and cooktop seen from the front" loading="lazy" decoding="async"><figcaption>Captures from the Unreal Engine project</figcaption></figure>
+  </div>
+  <p class="mypart mypart--dark"><b>My part</b><span>Light and material. Raw stone, dark timber and one red niche: the scene depends on how the stone reads against the daylight. I directed that balance and graded the final images.</span></p>
+  <details class="info">
+    <summary><span>Project notes</span><i></i></summary>
+    <div class="info-body">
+      <dl>
+        <dt>Engine</dt><dd>Unreal Engine</dd>
+      </dl>
+    </div>
+  </details>
+</article>
+
+<article class="p-mk" id="p-modular-kitchen" aria-labelledby="mk-title">
+  <div class="mk-top">
+    <div class="mk-text">
+      <span class="pnum">3.5</span>
+      <h3 id="mk-title" class="ptitle-s">Modular Kitchen<br><em>surface library</em></h3>
+      <p>Kitchen interiors rendered in Unreal Engine, with one detail shot re-rendered for every worktop surface in the range, so a surface can be compared in the same light and from the same camera.</p>
+      <ul class="mk-mats" aria-label="Worktop surface"><li><button type="button" data-m="calacatta_oro" aria-pressed="true">Calacatta Oro</button></li><li><button type="button" data-m="bianco_dior" aria-pressed="false">Bianco Dior</button></li><li><button type="button" data-m="armaninoir" aria-pressed="false">Armani Noir</button></li><li><button type="button" data-m="verdi_alpi" aria-pressed="false">Verdi Alpi</button></li><li><button type="button" data-m="taj_mahal" aria-pressed="false">Taj Mahal</button></li><li><button type="button" data-m="sahara_noir" aria-pressed="false">Sahara Noir</button></li><li><button type="button" data-m="travertino_classic" aria-pressed="false">Travertino Classic</button></li><li><button type="button" data-m="panda" aria-pressed="false">Panda</button></li><li><button type="button" data-m="pietra_imperial" aria-pressed="false">Pietra Imperial</button></li><li><button type="button" data-m="nero_mariana" aria-pressed="false">Nero Mariana</button></li></ul>
+    </div>
+    <figure class="mk-detail"><img src="./media/img/mks-calacatta_oro.webp" width="900" height="1200" alt="Worktop detail, Calacatta Oro" decoding="async" loading="lazy"><figcaption>Same camera, same light · <span class="mk-name">Calacatta Oro</span></figcaption></figure>
+  </div>
+  <div class="mk-row">
+    <figure class="mk-w"><img src="./media/img/mk-1.webp" width="1920" height="1080" alt="Kitchen with island and bar stools under a stone backsplash" loading="lazy" decoding="async"></figure>
+    <figure><img src="./media/img/mk-2.webp" width="1920" height="1365" alt="Dining table facing a garden through sliding glazing" loading="lazy" decoding="async"></figure>
+    <figure><img src="./media/img/mk-4.webp" width="1920" height="1331" alt="Cooking zones marked on a stone worktop" loading="lazy" decoding="async"></figure>
+  </div>
+  <p class="mypart mypart--flush"><b>My part</b><span>Consistency. Ten stones can only be compared if nothing else moves, so the camera, the light and the objects on the worktop stay fixed. I directed the set and controlled the image quality across the range.</span></p>
+  <p class="mk-note">Unreal Engine renders</p>
+</article>
+
+
+<section class="p-vr" id="p-vr" aria-label="VR and 360 projects">
+  <div class="vr-track">
+    <article class="vr-panel vr-ege" aria-labelledby="ege-title">
+      <div class="vr-text">
+        <span class="pnum">Archive · 01</span>
+        <h3 id="ege-title" class="ptitle-s">Ege Yapı<br>Housing 360° Tour</h3>
+        <p>A housing estate presented as a 360° VR tour: plans, streets, façades, landscape and interiors.</p>
+      </div>
+      <figure class="vr-main"><img src="./media/img/c-065-030.webp" width="1028" height="579" alt="Indoor pool in the Ege Yapı 360° tour" loading="lazy" decoding="async"></figure>
+      <figure class="vr-s1"><img src="./media/img/c-066-033.webp" width="502" height="311" alt="Living room in the 360° tour, with navigation hotspots" loading="lazy" decoding="async"></figure>
+      <figure class="vr-s2"><img src="./media/img/c-066-035.webp" width="502" height="311" alt="Dining room in the 360° tour" loading="lazy" decoding="async"></figure>
+    </article>
+    <article class="vr-panel vr-cat" aria-labelledby="cat-title">
+      <div class="vr-text">
+        <span class="pnum">Archive · 02</span>
+        <h3 id="cat-title" class="ptitle-s">VR Catalogue V.2<br><em>with BETEK</em></h3>
+        <p>A home-design application where rooms are recoloured from the Filli Boya range, inside VR.</p>
+        <a class="ext" href="https://youtu.be/NMXJ95GAv2o" target="_blank" rel="noopener">Video on YouTube</a>
+      </div>
+      <figure class="vr-main"><img src="./media/img/c-069-050.webp" width="1028" height="578" alt="Choosing a paint colour in VR from a swatch panel" loading="lazy" decoding="async"></figure>
+      <figure class="vr-s1"><img src="./media/img/c-070-053.webp" width="502" height="311" alt="Brand entrance hall of the VR catalogue" loading="lazy" decoding="async"></figure>
+      <figure class="vr-s2"><img src="./media/img/c-070-055.webp" width="502" height="311" alt="Kitchen scene in the VR catalogue" loading="lazy" decoding="async"></figure>
+    </article>
+    <article class="vr-panel vr-air" aria-labelledby="air-title">
+      <div class="vr-text">
+        <span class="pnum">Archive · 03</span>
+        <h3 id="air-title" class="ptitle-s">Diori Hamani<br>Airport VR</h3>
+        <p>A virtual model of the airport design in Niger, walked in VR with switchable finishes.</p>
+      </div>
+      <figure class="vr-main"><img src="./media/img/c-064-025.webp" width="502" height="312" alt="VR hands in front of the terminal canopy" loading="lazy" decoding="async"></figure>
+      <figure class="vr-s1"><img src="./media/img/c-064-022.webp" width="502" height="311" alt="Aircraft seen through the terminal glazing" loading="lazy" decoding="async"></figure>
+      <figure class="vr-s2"><img src="./media/img/c-064-023.webp" width="503" height="516" alt="Terminal façade at dusk" loading="lazy" decoding="async"></figure>
+    </article>
+  </div>
+  <p class="vr-note">Process, art direction and image quality on all three. Stills from the Atlas Space project catalogue, shown at the size they survive in.</p>
+</section>
+
+<section class="bs-open" id="built" aria-labelledby="bs-title">
+  <p class="eyebrow">04 — Built Spaces</p>
+  <h2 id="bs-title" class="mega split"><span>Designed, then</span> <span><em>built</em></span></h2>
+</section>
+
+<article class="p-bs bs-ggt" id="p-gaming-gen-tr" aria-labelledby="ggt-title">
+  <div class="bs-text">
+    <span class="pnum">4.1</span>
+    <h3 id="ggt-title" class="ptitle-s">Gaming.Gen.TR<br><em>Showroom</em></h3>
+    <p>One showroom for several hardware brands, without the usual RGB retail language. White surfaces and controlled light keep the products as the colour in the room; the store was also built as a VR model to test layouts and display systems.</p>
+    <p class="bs-role">I led the design process and the art direction: how much light, how much white, and how each brand sits in the same room.</p>
+    <p class="bs-meta">GarageAtlas, design &amp; build · Istanbul</p>
+  </div>
+  <figure class="bs-main"><img src="./media/img/ggt-built-1.webp" width="1920" height="1280" alt="Showroom entrance and brand wall" loading="lazy" decoding="async"></figure>
+  <figure class="bs-s1"><img src="./media/img/ggt-built-3.webp" width="1920" height="1280" alt="Product walls and central demo island" loading="lazy" decoding="async"></figure>
+  <div class="bs-pair">
+    <figure><img src="./media/img/ggt-vr-2.webp" width="1355" height="697" alt="VR twin of the showroom" loading="lazy" decoding="async"><figcaption>VR twin</figcaption></figure>
+    <figure><img src="./media/img/ggt-built-2.webp" width="1920" height="1280" alt="The built showroom" loading="lazy" decoding="async"><figcaption>Built</figcaption></figure>
+  </div>
+</article>
+
+<article class="p-bs bs-mf" id="p-manifest" aria-labelledby="mf-title">
+  <div class="bs-text">
+    <span class="pnum">4.2</span>
+    <h3 id="mf-title" class="ptitle-s">Manifest<br><em>Gaming Room</em></h3>
+    <p>One room for long competitive sessions and for relaxed social use: a workstation zone and a lounge, a hand-sprayed graphic wall, custom shelving and indirect light.</p>
+    <p class="bs-role">I led the process from layout to finished room and directed its atmosphere: colour, light and the graphic wall.</p>
+    <p class="bs-meta">GarageAtlas, design &amp; build · built December 2025</p>
+  </div>
+  <figure class="bs-main"><video class="autoplay" muted playsinline loop preload="none" poster="./media/img/mf-f-room.webp" data-src="./media/v/manifest.mp4"></video></figure>
+  <figure class="bs-s1"><img src="./media/img/mf-3.webp" width="1440" height="1920" alt="Lounge and graphic wall" loading="lazy" decoding="async"></figure>
+  <figure class="bs-s2"><img src="./media/img/mf-2.webp" width="1920" height="1440" alt="Workstation zone" loading="lazy" decoding="async"></figure>
+</article>
+
+<section class="bs-open av-open" id="archviz" aria-labelledby="av-title">
+  <p class="eyebrow">05 — Architectural Visualization</p>
+  <h2 id="av-title" class="mega split"><span>Light on</span> <span>a <em>drawing</em></span></h2>
+</section>
+
+<article class="p-kp" id="p-karaagac" aria-labelledby="kp-title">
+  <div class="kp-stage">
+    <div class="kp-head">
+      <span class="pnum">5.1</span>
+      <h3 id="kp-title" class="ptitle-s">Karaağaç<br><em>Caravan Park</em></h3>
+      <p class="kp-state" aria-live="polite">Site plan, 1/200</p>
+    </div>
+    <div class="kp-frame">
+      <img src="./media/img/kp-plan-reg.webp" width="1920" height="904" alt="Site plan of the caravan park: diagonal pitches around a one-way loop, aquapark on the right" loading="lazy" decoding="async">
+      <img class="kp-model" src="./media/img/kp-site-aerial.webp" width="1920" height="904" alt="The same site as a rendered model, seen from above" loading="lazy" decoding="async">
+      <i class="kp-line" aria-hidden="true"></i>
+    </div>
+  </div>
+  <div class="kp-text">
+    <p>A caravan park and aquapark on a 7,046 m² plot in Arsuz, Hatay. The pitches sit on diagonal bays along a one-way loop, so a towed caravan enters and leaves without reversing. The buildings stay on one storey: stone, timber pergolas and perforated block.</p>
+    <p class="mypart mypart--in"><b>My part</b><span>Process and image. I directed how the project is told, from the drawing to the evening light on the stone, and carried the visuals through post-production.</span></p>
+    <p class="bs-meta">GarageAtlas · design package, January 2026</p>
+  </div>
+  <figure class="kp-wide"><img src="./media/img/kp-elev-1.webp" width="1920" height="700" alt="Aquapark building at dusk, pergola and pool edge" loading="lazy" decoding="async"></figure>
+  <div class="kp-pair">
+    <figure><img src="./media/img/kp-site-aerial2.webp" width="1920" height="1025" alt="Pool, slides and the aquapark building from above" loading="lazy" decoding="async"></figure>
+    <figure><img src="./media/img/kp-elev-2.webp" width="1920" height="684" alt="Café front under the timber pergola" loading="lazy" decoding="async"><figcaption>Visualizations from the design package</figcaption></figure>
+  </div>
+</article>
+
+<article class="p-my" id="p-mayagoz" aria-labelledby="my-title">
+  <figure class="my-cover"><img src="./media/img/my-1.webp" width="1920" height="1152" alt="Store window at night: triangular light frames in front of a walnut and gold relief" loading="lazy" decoding="async"></figure>
+  <div class="my-head">
+    <span class="pnum">5.2</span>
+    <h3 id="my-title" class="ptitle">Mayagöz<br><em>Optic Store</em></h3>
+  </div>
+  <div class="my-body">
+    <div class="my-text">
+      <p>An eyewear store and a café on one floor. In the store, dark stone and walnut keep the light on the frames; in the café, a raised timber deck curves around the seating.</p>
+      <p class="mypart mypart--in"><b>My part</b><span>Atmosphere. The images are nearly black, so every light has a reason. I directed the lighting and the mood and did the post-production.</span></p>
+      <p class="bs-meta">Interior visualization</p>
+      <figure class="my-plan"><img src="./media/img/my-plan.webp" width="1400" height="1488" alt="Coloured ground-floor plan: eyewear store on the left, café along the angled façade" loading="lazy" decoding="async"><figcaption>Ground floor: store on the left, café along the angled façade</figcaption></figure>
+    </div>
+    <div class="my-figs">
+      <figure><img src="./media/img/my-3.webp" width="1920" height="1152" alt="Display wall and marble counter under the relief" loading="lazy" decoding="async"></figure>
+      <figure class="my-in"><img src="./media/img/my-4.webp" width="1920" height="1440" alt="Café seating between stone columns" loading="lazy" decoding="async"></figure>
+      <figure><img src="./media/img/my-5.webp" width="1920" height="1440" alt="Café counter and the curved deck behind a perforated screen" loading="lazy" decoding="async"></figure>
+    </div>
+  </div>
+</article>
+
+<article class="p-4a" id="p-4a" aria-labelledby="4a-title">
+  <div class="fa-text">
+    <span class="pnum">5.3</span>
+    <h3 id="4a-title" class="ptitle-s">4A Elektrik<br><em>Office</em></h3>
+    <p>An office for an electrical engineering firm, under a pitched roof. The ceiling folds into hexagons over the open plan and into facets around the meeting rooms, and the light follows the folds.</p>
+    <p class="mypart mypart--in"><b>My part</b><span>Daylight and composition: art direction of the views and the final image work.</span></p>
+    <p class="bs-meta">Interior visualization</p>
+  </div>
+  <figure class="fa-a"><img src="./media/img/4a-3.webp" width="1920" height="1152" alt="Meeting room with faceted dark timber wall and roof light" loading="lazy" decoding="async"></figure>
+  <figure class="fa-b"><img src="./media/img/4a-1.webp" width="1920" height="1152" alt="Open office under a suspended hexagonal ceiling" loading="lazy" decoding="async"></figure>
+  <figure class="fa-c"><img src="./media/img/4a-4.webp" width="1898" height="1104" alt="Entrance desk under the slope of the roof" loading="lazy" decoding="async"></figure>
+</article>
+
+<section class="ia-open tw-open" id="twins" aria-labelledby="tw-title">
+  <p class="eyebrow">06 — Digital Twins</p>
+  <h2 id="tw-title" class="mega split"><span>A city, read</span> <span>in <em>place</em></span></h2>
+</section>
+
+<article class="p-ks" id="p-kayseri" aria-labelledby="ks-title">
+  <div class="ks-stage">
+    <div class="ks-head">
+      <span class="pnum">6.1</span>
+      <h3 id="ks-title" class="ptitle-s">Kayseri <em>Digital Twin</em></h3>
+    </div>
+    <div class="ks-screen"><canvas class="ks-canvas" role="img" aria-label="Screen recording of the city square turning from day to night, driven by scroll"></canvas></div>
+    <ol class="ks-time"><li class="is-on"><b></b>Day</li><li><b></b>Dusk</li><li><b></b>Night</li></ol>
+  </div>
+  <div class="ks-after">
+    <div class="ks-text">
+      <p>The centre of Kayseri as a real-time model. Traffic runs through the squares, the panels sit over the streets they describe, and the same view can be read by day and by night.</p>
+      <p class="mypart mypart--in"><b>My part</b><span>Legibility. A city model fails when the data hides the city. I directed the balance between the panels and the streets and the light through the day, and worked with the technical team on both.</span></p>
+      <p class="bs-meta">Atlas Space · Unity · recorded in 2025</p>
+      <a class="ext" href="https://youtu.be/c_gLA1VyKV8" target="_blank" rel="noopener">Video on YouTube</a>
+    </div>
+    <figure class="ks-a"><img src="./media/img/kt-dash-5.webp" width="1920" height="1078" alt="The clock tower at street level with traffic panels" loading="lazy" decoding="async"></figure>
+    <figure class="ks-b"><img src="./media/img/kt-dash-4.webp" width="1920" height="1083" alt="The avenue and the clock tower from above" loading="lazy" decoding="async"></figure>
+  </div>
+</article>
+
+<article class="p-kn" id="p-konya" aria-labelledby="kn-title">
+  <div class="kn-text">
+    <span class="pnum">6.2</span>
+    <h3 id="kn-title" class="ptitle-s">Konya <em>Digital Twin</em></h3>
+    <p>Here the city is read in layers. Traffic, buildings, population, culture and cameras each open their own panels over one model of the centre.</p>
+    <p class="mypart mypart--in"><b>My part</b><span>Creative direction: how the layers look over the model by day and by night, and keeping the team on one visual language.</span></p>
+    <p class="bs-meta">Atlas Space · Unity</p>
+  </div>
+  <figure class="kn-film"><video class="autoplay" muted playsinline loop preload="none" poster="./media/img/kn-f-night.webp" data-src="./media/v/konya.mp4"></video><figcaption>Original screen recording, at its own size</figcaption></figure>
+</article>
+
+<footer class="end" id="contact">
+  <p class="eyebrow">Contact</p>
+  <p class="end-next">Architecture, real-time 3D and interactive environments</p>
+  <a class="end-mail" href="mailto:cigdemduzgunes@hotmail.com">cigdemduzgunes@hotmail.com</a>
+</footer>
+
+</main>
+
+<div class="player" hidden>
+  <button class="player-close" type="button" aria-label="Close video">Close</button>
+  <video controls playsinline></video>
+</div>
+
+<script src="./assets/js/gsap.min.js" defer></script>
+<script src="./assets/js/ScrollTrigger.min.js" defer></script>
+<script src="./assets/js/lenis.min.js" defer></script>
+<script src="./assets/main.js" defer></script>
+<script type="module" src="./assets/b3d.js"></script>
+</body>
+</html>
