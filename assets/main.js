@@ -222,14 +222,8 @@
     });
   }
 
-  /* 05 ArchViz: plan → model wipe; 06 Kayseri: day → night on scroll */
+  /* 05 ArchViz: Mayagöz cover; 06 Kayseri: day → night on scroll */
   function buildArchviz() {
-    const model = $(".kp-model"), line = $(".kp-line"), state = $(".kp-state");
-    const wipe = { p: 0 };
-    const set = () => { const x = wipe.p * 100; model.style.clipPath = `inset(0 ${100 - x}% 0 0)`; line.style.left = x + "%"; line.style.opacity = x > 0.5 && x < 99.5 ? 1 : 0; const t = x < 50 ? "Site plan, 1/200" : "Site model"; if (state.textContent !== t) state.textContent = t; };
-    set();
-    gsap.timeline({ defaults: { ease: "none" }, scrollTrigger: { trigger: ".kp-stage", start: "top top", end: () => "+=" + innerHeight * 1.8, pin: true, scrub: 0.6 } })
-      .to({}, { duration: 0.18 }).to(wipe, { p: 1, duration: 0.64, onUpdate: set }).to({}, { duration: 0.18 });
     gsap.fromTo(".my-cover img", { yPercent: -5, scale: 1.1 }, { yPercent: 5, scale: 1.02, ease: "none", scrollTrigger: { trigger: ".my-cover", start: "top bottom", end: "bottom top", scrub: true } });
   }
   function buildTwins() {
