@@ -190,4 +190,6 @@ a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-unde
 .dg img{min-width:0}.an2{padding-top:30px}.cr2{margin-top:30px;padding-left:0!important;padding-right:0!important}.cr2 figcaption{padding-left:var(--x);padding-right:var(--x)}.one.dg{padding:0}.one.dg figcaption{padding-left:var(--x);padding-right:var(--x)}
 .bb{filter:brightness(.55)}.v28{background:#060708}
 .v24 .kn{margin-top:0}
+
+.v09 .pc{margin-top:58px;flex:none;height:calc(63svh - 58px)!important}.v24 .cmp{margin-top:58px}
 }
