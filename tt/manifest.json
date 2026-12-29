@@ -1,0 +1,25 @@
+{
+  "project": "Residential Sales Application",
+  "source": "Unreal Engine 5.8.4 Lumen (Movie Render Queue, 8 spatial samples, Camera_02 working copy)",
+  "rendered_at": "2026-12-29",
+  "resolution": [1280, 720],
+  "frames_per_orbit": 72,
+  "degrees_per_frame": 5,
+  "start_azimuth_deg": 35,
+  "orbits": {
+    "street": {
+      "label": "Street",
+      "pattern": "street/f_{00..71}.webp",
+      "frames": 72,
+      "total_mb": 5.51,
+      "default_frame": 0
+    },
+    "aerial": {
+      "label": "Aerial",
+      "pattern": "aerial/f_{00..71}.webp",
+      "frames": 72,
+      "total_mb": 8.52,
+      "default_frame": 0
+    }
+  }
+}
